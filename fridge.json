@@ -1,0 +1,31 @@
+{
+  "fridge": [
+    "eggs",
+    "milk",
+    "spinach",
+    "cheese"
+  ],
+  "pantry": [
+    "rice",
+    "olive oil",
+    "garlic",
+    "onions"
+  ],
+  "proteins": [
+    "chicken breast"
+  ],
+  "vegetables": [
+    "bell peppers",
+    "tomatoes"
+  ],
+  "herbs_spices": [
+    "cumin",
+    "paprika",
+    "salt",
+    "pepper"
+  ],
+  "dietary_restrictions": [],
+  "meal_type": "dinner",
+  "cook_time_minutes": 30,
+  "servings": 2
+}
